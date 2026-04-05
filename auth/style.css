@@ -24,11 +24,11 @@ h3{
   height: 400px;
 
   background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
-              url('images/3d.jpg'); 
+              url('auth/images/3d.jpg'); 
 
   background-size: cover;
   background-position: center;
-
+  background-image: url('images/3d.jpg');
   display: flex;
   justify-content: center;
   align-items: center;
